@@ -1,0 +1,1 @@
+This project is related to [SGO Trainer (PHP Temporary Version)](https://github.com/Wujidadi/SGO-Trainer-PHP-Temp).
